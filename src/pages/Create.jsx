@@ -313,7 +313,7 @@ export default function Create() {
     };
 
     try {
-      const res = await fetch('http://localhost:3111/generate-brutalgram', {
+      const res = await fetch('https://brutalgram-server.onrender.com/generate-brutalgram', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
